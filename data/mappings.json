@@ -15200,7 +15200,8 @@
       "mon",
       "ocean",
       "approved_UKCM2",
-      "diagnostic_review_data_available_OI_UKCM2"
+      "diagnostic_review_data_available_OI_UKCM2",
+      "diagnostic_review_ok_OI_UKCM2"
     ],
     "title": "Variable ocean.sfy.tavg-u-hxy-sea.mon.glb (Omon.sfyint)"
   },
@@ -15266,7 +15267,8 @@
       "mon",
       "ocean",
       "approved_UKCM2",
-      "diagnostic_review_data_available_OI_UKCM2"
+      "diagnostic_review_data_available_OI_UKCM2",
+      "diagnostic_review_ok_OI_UKCM2"
     ],
     "title": "Variable ocean.sfx.tavg-u-hxy-sea.mon.glb (Omon.sfxint)"
   },
@@ -17359,7 +17361,8 @@
       "UKESM1",
       "HadGEM3-GC31",
       "approved",
-      "diagnostic_review_data_available_OI_UKCM2"
+      "diagnostic_review_data_available_OI_UKCM2",
+      "diagnostic_review_ok_OI_UKCM2"
     ],
     "title": "Variable ocean.masso.tavg-u-hm-sea.mon.glb (Omon.masso)"
   },
@@ -18902,7 +18905,8 @@
       "ocean",
       "CMIP6",
       "approved_UKCM2",
-      "diagnostic_review_data_available_OI_UKCM2"
+      "diagnostic_review_data_available_OI_UKCM2",
+      "diagnostic_review_ok_OI_UKCM2"
     ],
     "title": "Variable ocean.hfsnthermds.tavg-u-hxy-sea.mon.glb (Omon.hfsnthermds2d)"
   },
@@ -20505,7 +20509,7 @@
       "HadGEM3-GC31",
       "approved",
       "diagnostic_review_data_available_OI_UKCM2",
-      "diagnostic_review_inspection_required_OI_UKCM2",
+      "diagnostic_review_ok_OI_UKCM2",
       "diagnostic_review_data_available_OI_UKESM",
       "diagnostic_review_ok_OI_UKESM"
     ],
