@@ -103184,6 +103184,7 @@
       "UKESM1",
       "HadGEM3-GC31",
       "approved",
+      "diagnostic_review_ok",
       "diagnostic_review_data_available"
     ],
     "title": "Variable aerosol.no2.tavg-h2m-hxy-u.1hr.glb (AERhr.sfno2)"

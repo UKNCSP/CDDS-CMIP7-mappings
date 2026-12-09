@@ -17185,9 +17185,9 @@
     ],
     "models_in_stash": [
       "UKCM2",
+      "UKESM1-3x",
       "HadGEM3-GC31",
-      "UKESM1",
-      "UKESM1-3x"
+      "UKESM1"
     ],
     "stream": "ap6"
   },
@@ -25174,10 +25174,10 @@
     ],
     "models_in_stash": [
       "UKCM2",
+      "UKESM1-3",
       "HadGEM3-GC31",
-      "UKESM1",
       "UKESM2",
-      "UKESM1-3"
+      "UKESM1"
     ],
     "stream": "ap4"
   },
@@ -26689,6 +26689,7 @@
       "UKESM1",
       "HadGEM3-GC31",
       "approved",
+      "diagnostic_review_ok",
       "diagnostic_review_data_available"
     ],
     "models_in_stash": [
