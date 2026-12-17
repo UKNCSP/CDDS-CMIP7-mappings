@@ -6864,7 +6864,7 @@
     },
     "Mapping information": {
       "Expression HadGEM3-GC31": "vicen / aicen",
-      "Expression UKCM2": "siitdthick",
+      "Expression UKCM2": "replace_ice_category_with_category_max_thickness(siitdthick)",
       "Expression UKESM1": "vicen / aicen",
       "Expression UKESM1-3": "vicen / aicen",
       "Model units": "m"
@@ -6952,7 +6952,7 @@
     },
     "Mapping information": {
       "Expression HadGEM3-GC31": "snowfracn",
-      "Expression UKCM2": "siitdsnconc/100.",
+      "Expression UKCM2": "replace_ice_category_with_category_max_thickness(siitdsnconc/100.)",
       "Expression UKESM1": "snowfracn",
       "Expression UKESM1-3": "snowfracn",
       "Model units": "1"
@@ -6995,7 +6995,7 @@
     },
     "Mapping information": {
       "Expression HadGEM3-GC31": "aicen",
-      "Expression UKCM2": "siitdconc/100.",
+      "Expression UKCM2": "replace_ice_category_with_category_max_thickness(siitdconc/100.)",
       "Expression UKESM1": "aicen",
       "Expression UKESM1-3": "aicen",
       "Model units": "1"
@@ -10423,7 +10423,7 @@
       "Variable status": "New"
     },
     "Mapping information": {
-      "Expression UKCM2": "siitdthick",
+      "Expression UKCM2": "replace_ice_category_with_category_max_thickness(siitdthick)",
       "Expression UKESM1-3": "vicen / aicen",
       "Model units": "m"
     },
@@ -10436,7 +10436,8 @@
       "day",
       "seaIce",
       "approved_UKESM",
-      "approved_UKCM2"
+      "approved_UKCM2",
+      "diagnostic_review_data_available_OI_UKCM2"
     ],
     "title": "Variable seaIce.siitdthick.tavg-u-hxy-si.day.glb (SIday.siitdthick)"
   },
@@ -10459,7 +10460,7 @@
       "Variable status": "New"
     },
     "Mapping information": {
-      "Expression UKCM2": "siitdsnthick",
+      "Expression UKCM2": "replace_ice_category_with_category_max_thickness(siitdsnthick)",
       "Expression UKESM1-3": "vsnon / aicen",
       "Model units": "m"
     },
@@ -10473,7 +10474,8 @@
       "day",
       "seaIce",
       "approved_UKESM",
-      "approved_UKCM2"
+      "approved_UKCM2",
+      "diagnostic_review_data_available_OI_UKCM2"
     ],
     "title": "Variable seaIce.siitdsnthick.tavg-u-hxy-si.day.glb (SIday.siitdsnthick)"
   },
@@ -10496,7 +10498,7 @@
       "Variable status": "New"
     },
     "Mapping information": {
-      "Expression UKCM2": "siitdsnconc/100.",
+      "Expression UKCM2": "replace_ice_category_with_category_max_thickness(siitdsnconc/100.)",
       "Expression UKESM1-3": "snowfracn",
       "Model units": "1"
     },
@@ -10510,7 +10512,8 @@
       "day",
       "seaIce",
       "approved_UKESM",
-      "approved_UKCM2"
+      "approved_UKCM2",
+      "diagnostic_review_data_available_OI_UKCM2"
     ],
     "title": "Variable seaIce.siitdsnconc.tavg-u-hxy-si.day.glb (SIday.siitdsnconc)"
   },
@@ -10533,7 +10536,7 @@
       "Variable status": "New"
     },
     "Mapping information": {
-      "Expression UKCM2": "siitdconc/100.",
+      "Expression UKCM2": "replace_ice_category_with_category_max_thickness(siitdconc/100.)",
       "Expression UKESM1-3": "aicen",
       "Model units": "1"
     },
@@ -10547,7 +10550,8 @@
       "day",
       "seaIce",
       "approved_UKESM",
-      "approved_UKCM2"
+      "approved_UKCM2",
+      "diagnostic_review_data_available_OI_UKCM2"
     ],
     "title": "Variable seaIce.siitdconc.tavg-u-hxy-si.day.glb (SIday.siitdconc)"
   },
